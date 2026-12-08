@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101716">
+  <meta name="description" content="Uma experiência demonstrativa para uma joalheria de luxo: coleção, atendimento por vídeo e gestão em uma apresentação interativa.">
+  <meta name="robots" content="noindex,nofollow">
+  <title>AURÉ — Experiência de joalheria</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true"><defs>
+    <symbol id="i-gem" viewBox="0 0 24 24"><path d="m3 8 4-5h10l4 5-9 13L3 8Z M3 8h18M7 3l5 18 5-18M7 3l5 5 5-5"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 7h14l1 14H4L5 7Z M8 8V6a4 4 0 0 1 8 0v2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.6 5.6 0 0 0-8 0L12 5.5l-.9-.9a5.6 5.6 0 0 0-7.9 7.9L12 21l8.8-8.5a5.6 5.6 0 0 0 0-7.9Z"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 9 6-3v12l-6-3"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 4V3H3v13h1"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7V5Z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <div class="demo-bar">
+    <span class="demo-label"><span class="demo-mark">A</span> <span>Demonstração interativa</span></span>
+    <nav class="demo-views" aria-label="Experiências da demonstração">
+      <button class="view-button is-active" data-view="store" aria-pressed="true">Vitrine</button>
+      <button class="view-button" data-view="admin" aria-pressed="false"><svg class="icon"><use href="#i-grid"/></svg>Painel de gestão</button>
+      <a class="proposal-link" href="../proposta-joalheria/" target="_blank" rel="noopener">Ver proposta</a>
+    </nav>
+  </div>
+
+  <div id="store-view">
+    <header class="site-header">
+      <a href="#inicio" class="wordmark" aria-label="Auré, início"><svg class="icon brand-gem"><use href="#i-gem"/></svg><span>AURÉ<small>JOIAS</small></span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Navegação da vitrine">
+        <a href="#colecao">A coleção</a><a href="#olhar">Nos detalhes</a><a href="#atendimento">Atendimento privado</a>
+      </nav>
+      <div class="header-actions">
+        <button class="text-video" data-open-video><svg class="icon"><use href="#i-video"/></svg><span>Conheça por vídeo</span></button>
+        <button class="icon-button selection-toggle" data-open-selection aria-label="Ver minha seleção"><svg class="icon"><use href="#i-bag"/></svg><span class="selection-count" data-selection-count>0</span></button>
+        <button class="icon-button mobile-menu" id="menu-button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav"><svg class="icon"><use href="#i-menu"/></svg></button>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-image-wrap"><img class="hero-image" id="hero-image" src="assets/ring-violet.webp" alt="Anel de duas pedras violeta em uma apresentação de estúdio" fetchpriority="high" width="1536" height="1536"></div>
+        <div class="hero-halo" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="fine-line"></span> UMA NOVA FORMA DE DESCOBRIR JOIAS</p>
+          <h1 id="hero-title">O extraordinário<br> mora nos<br> <em>detalhes.</em></h1>
+          <p class="hero-description">Peças que despertam o olhar.<br> Uma experiência que aproxima você de cada detalhe.</p>
+          <div class="hero-ctas"><a class="button button-gold" href="#colecao">Descubra a coleção</a><button class="button button-quiet" data-open-video><svg class="icon"><use href="#i-play"/></svg>Conheça de perto</button></div>
+          <p class="hero-caption">SUA SELEÇÃO. SEU MOMENTO.</p>
+        </div>
+        <button class="hero-piece-label" data-product="violet"><span>EM DESTAQUE</span><strong>Dueto Violeta</strong><span class="hero-piece-detail">Explore a peça <svg class="icon"><use href="#i-plus"/></svg></span></button>
+        <div class="hero-footer"><span>Uma coleção para descobrir com calma.</span><div class="hero-dots" role="group" aria-label="Peça em destaque"><button class="hero-dot is-active" data-hero="violet" aria-label="Exibir Dueto Violeta" aria-pressed="true"></button><button class="hero-dot" data-hero="blue" aria-label="Exibir Azul Sereno" aria-pressed="false"></button><button class="hero-dot" data-hero="red" aria-label="Exibir Dueto Rubro" aria-pressed="false"></button></div><span class="hero-scroll">EXPLORE A EXPERIÊNCIA</span></div>
+      </section>
+
+      <div class="signature-strip"><span>UM OLHAR MAIS PRÓXIMO</span><svg class="icon"><use href="#i-gem"/></svg><span>UMA ESCOLHA MAIS PESSOAL</span><svg class="icon"><use href="#i-gem"/></svg><span>UMA EXPERIÊNCIA SUA</span></div>
+
+      <section class="collection section-pad" id="colecao" aria-labelledby="collection-title">
+        <div class="section-heading reveal"><div><p class="eyebrow">A COLEÇÃO</p><h2 id="collection-title">Encontre o seu<br> <em>próximo encanto.</em></h2></div><div class="heading-aside"><p>Descubra as peças, selecione suas favoritas<br class="desktop-only"> e leve sua escolha para um atendimento particular.</p><span class="editorial-note">Três peças. Diferentes formas de se expressar.</span></div></div>
+        <div class="collection-toolbar"><div class="filter-tabs" role="group" aria-label="Filtrar peças"><button class="filter-tab is-active" data-filter="all" aria-pressed="true">Todas as peças <span>3</span></button><button class="filter-tab" data-filter="selected" aria-pressed="false">Minha seleção <span data-selection-count>0</span></button></div><p>Curadoria de apresentação</p></div>
+        <div class="product-grid" id="product-grid"></div>
+        <div class="collection-end"><span>Gostou de uma peça? Conheça seus detalhes em um atendimento.</span><button class="text-link" data-open-selection>Ver minha seleção <svg class="icon"><use href="#i-bag"/></svg></button></div>
+      </section>
+
+      <section class="editorial" id="olhar" aria-labelledby="editorial-title">
+        <div class="editorial-photo reveal"><img src="assets/ring-red.webp" alt="Anel de duas pedras em tons vermelhos, apresentado em um estojo de veludo vermelho" width="1536" height="1536" loading="lazy"><span class="photo-label">DUETO RUBRO · UM NOVO OLHAR</span></div>
+        <div class="editorial-content reveal"><p class="eyebrow">PRESENÇA EM CADA DETALHE</p><h2 id="editorial-title">Há escolhas que<br> merecem um<br> <em>olhar mais perto.</em></h2><p>A cor, as linhas, a maneira como a luz encontra a peça. Descubra sua seleção no seu tempo, com uma apresentação que valoriza o que você quer conhecer.</p><div class="editorial-rule"></div><blockquote>O encontro entre a beleza de uma joia<br> e a atenção de um atendimento pessoal.</blockquote><button class="button button-dark" data-product="red">Conhecer esta peça</button></div>
+      </section>
+
+      <section class="private-experience section-pad" id="atendimento" aria-labelledby="private-title">
+        <div class="section-heading reveal"><div><p class="eyebrow">ATENDIMENTO PRIVADO</p><h2 id="private-title">A boutique,<br> <em>onde você estiver.</em></h2></div><p class="heading-aside">Um convite para ver as peças de perto.<br> Um atendimento dedicado à sua escolha.</p></div>
+        <div class="private-grid">
+          <button class="video-teaser reveal" data-open-video aria-label="Abrir prévia demonstrativa do atendimento por vídeo"><img src="assets/ring-blue.webp" alt="Prévia visual da apresentação de uma joia durante o atendimento" width="1536" height="1536" loading="lazy"><span class="video-teaser-top"><span><svg class="icon"><use href="#i-lock"/></svg>ATENDIMENTO PARTICULAR</span><span class="preview-tag">PRÉVIA</span></span><span class="play-disc"><svg class="icon"><use href="#i-play"/></svg></span><span class="video-teaser-bottom"><span>Um novo jeito de escolher.<small>Explore a experiência por vídeo</small></span><span class="fake-controls"><svg class="icon"><use href="#i-mic"/></svg><svg class="icon"><use href="#i-video"/></svg></span></span></button>
+          <div class="private-copy reveal"><p class="eyebrow">PROXIMIDADE QUE FAZ DIFERENÇA</p><h3>Veja. Converse.<br> <em>Encontre a sua peça.</em></h3><p>Imagine receber um link, entrar no atendimento e conhecer as joias com a orientação do vendedor. Tudo conectado à sua seleção.</p><ul class="service-list"><li><svg class="icon"><use href="#i-video"/></svg><div><strong>Apresentação por vídeo</strong><span>Um olhar próximo para cada peça escolhida.</span></div></li><li><svg class="icon"><use href="#i-bag"/></svg><div><strong>Sua seleção, no mesmo lugar</strong><span>Organize as favoritas durante a conversa.</span></div></li><li><svg class="icon"><use href="#i-gem"/></svg><div><strong>Uma jornada até a compra</strong><span>Do atendimento à montagem do pedido.</span></div></li></ul><button class="button button-dark" data-open-video>Explorar atendimento por vídeo</button><p class="micro-note">Prévia interativa do fluxo. Nenhuma chamada real é iniciada.</p></div>
+        </div>
+      </section>
+
+      <section class="backstage section-pad" id="gestao" aria-labelledby="backstage-title"><div class="backstage-copy reveal"><p class="eyebrow">POR TRÁS DA EXPERIÊNCIA</p><h2 id="backstage-title">Beleza para<br> quem escolhe.<br> <em>Clareza para<br> quem vende.</em></h2><p>Explore uma prévia do painel que conecta a apresentação das joias à rotina da loja: catálogo, estoque, divulgação, atendimento e financeiro.</p><button class="button button-gold" data-view="admin"><svg class="icon"><use href="#i-grid"/></svg>Explorar o painel de gestão</button></div><div class="backstage-preview reveal"><div class="backstage-window"><div><span class="small-wordmark">AURÉ</span><span>Visão da operação</span></div><span class="data-label">DADOS ILUSTRATIVOS</span></div><div class="preview-stat"><span>Uma visão da sua joalheria</span><strong>Tudo se conecta.</strong></div><div class="preview-flow"><div><svg class="icon"><use href="#i-gem"/></svg><strong>Catálogo</strong><span>Peças em destaque</span></div><div><svg class="icon"><use href="#i-spark"/></svg><strong>Divulgação</strong><span>Conteúdo e agenda</span></div><div><svg class="icon"><use href="#i-video"/></svg><strong>Atendimento</strong><span>Vídeo e seleção</span></div></div><div class="preview-chart" aria-hidden="true"><svg viewBox="0 0 500 130"><defs><linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#cfbb8f" stop-opacity=".24"/><stop offset="1" stop-color="#cfbb8f" stop-opacity="0"/></linearGradient></defs><path d="M0 110C45 112 55 73 100 86S160 97 200 65S245 91 290 46S340 70 390 25S450 32 500 4V130H0Z" fill="url(#chartFill)"/><path d="M0 110C45 112 55 73 100 86S160 97 200 65S245 91 290 46S340 70 390 25S450 32 500 4" fill="none" stroke="#cfbb8f" stroke-width="2"/></svg></div><div class="preview-channels"><span>CANAIS NA DEMONSTRAÇÃO</span><div>Site oficial <i></i> Mercado Livre <i></i> Shopee <i></i> AliExpress</div></div><button class="preview-open" data-view="admin">Abrir demonstração do painel <svg class="icon"><use href="#i-grid"/></svg></button></div></section>
+
+      <section class="closing section-pad reveal"><svg class="icon closing-gem"><use href="#i-gem"/></svg><p class="eyebrow">UMA EXPERIÊNCIA PARA IMAGINAR O PRÓXIMO PASSO</p><h2>Sua joalheria,<br> <em>em uma nova perspectiva.</em></h2><div class="closing-buttons"><a class="button button-dark" href="#colecao">Voltar à coleção</a><a class="button button-outline" href="../proposta-joalheria/" target="_blank" rel="noopener">Conhecer a proposta do projeto</a></div></section>
+    </main>
+    <footer class="site-footer"><a href="#inicio" class="wordmark"><svg class="icon brand-gem"><use href="#i-gem"/></svg><span>AURÉ<small>JOIAS</small></span></a><div><p>Uma apresentação conceitual de joalheria.</p><p class="footer-note">AURÉ é uma identidade ilustrativa desta demonstração. Fotos fornecidas pelo cliente, com apresentações tratadas por IA. Materiais, características e valores reais devem ser definidos pela joalheria. Esta página não realiza vendas nem videochamadas.</p></div><button class="text-link" data-view="admin">Conhecer a gestão</button></footer>
+  </div>
+
+  <main id="admin-view" hidden aria-label="Demonstração do painel de gestão"></main>
+  <dialog id="product-dialog" class="product-dialog" aria-labelledby="product-dialog-title"><div id="product-dialog-content"></div></dialog>
+  <dialog id="selection-dialog" class="selection-dialog" aria-labelledby="selection-dialog-title"><div id="selection-dialog-content"></div></dialog>
+  <dialog id="video-dialog" class="video-dialog" aria-labelledby="video-dialog-title"><div id="video-dialog-content"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
